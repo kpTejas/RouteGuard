@@ -1,0 +1,556 @@
+{
+  "model_version": "rg-1.0.0-3c79c86b",
+  "app_version": "1.0.0",
+  "trained_at": "2026-12-16T18:18:07.252370+00:00",
+  "experiment_name": "RouteGuard-Ticket-Triage",
+  "experiment_id": "725928868513534268",
+  "mlflow_tracking_uri": "file:///C:/Projects/RouteGuard/mlruns",
+  "dataset": {
+    "path": "C:\\Projects\\RouteGuard\\data\\tickets.csv",
+    "total_rows": 1500,
+    "train_rows": 1200,
+    "test_rows": 300,
+    "random_seed": 42,
+    "sha256": "3c79c86ba0a43625e9b37160e89a50e9460cce92485ff185afc2bacc01f278e2"
+  },
+  "artifacts": {
+    "priority_model": "C:\\Projects\\RouteGuard\\models\\priority_model.joblib",
+    "queue_model": "C:\\Projects\\RouteGuard\\models\\queue_model.joblib"
+  },
+  "targets": {
+    "priority": {
+      "labels": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "selected_model": {
+        "algorithm": "Calibrated LinearSVC",
+        "mlflow_run_id": "83188bf3fc9c4bd7886f1ea6cb3fafde",
+        "hyperparameters": {
+          "C": 1.0,
+          "calibration_method": "sigmoid",
+          "cv": 3,
+          "random_state": 42
+        },
+        "training_duration_sec": 0.4673,
+        "metrics": {
+          "accuracy": 0.92,
+          "macro_f1": 0.9227,
+          "precision": 0.9169,
+          "recall": 0.9305
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ],
+          "matrix": [
+            [
+              45,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              95,
+              3,
+              2
+            ],
+            [
+              1,
+              7,
+              90,
+              5
+            ],
+            [
+              0,
+              3,
+              0,
+              46
+            ]
+          ]
+        },
+        "selected": true
+      },
+      "candidates": [
+        {
+          "algorithm": "Multinomial Naive Bayes",
+          "mlflow_run_id": "a859665fb7d3480dbb43b9363b49572c",
+          "hyperparameters": {
+            "alpha": 0.5,
+            "fit_prior": true
+          },
+          "training_duration_sec": 0.1253,
+          "metrics": {
+            "accuracy": 0.9,
+            "macro_f1": 0.8978,
+            "precision": 0.8972,
+            "recall": 0.9009
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Low",
+              "Medium",
+              "High",
+              "Critical"
+            ],
+            "matrix": [
+              [
+                40,
+                1,
+                4,
+                1
+              ],
+              [
+                3,
+                95,
+                3,
+                1
+              ],
+              [
+                0,
+                7,
+                89,
+                7
+              ],
+              [
+                0,
+                2,
+                1,
+                46
+              ]
+            ]
+          },
+          "selected": false
+        },
+        {
+          "algorithm": "Random Forest",
+          "mlflow_run_id": "fe9a03a3effb40bc82448fe83248ef5a",
+          "hyperparameters": {
+            "n_estimators": 200,
+            "max_depth": 24,
+            "min_samples_split": 2,
+            "random_state": 42
+          },
+          "training_duration_sec": 0.839,
+          "metrics": {
+            "accuracy": 0.8967,
+            "macro_f1": 0.893,
+            "precision": 0.8845,
+            "recall": 0.9048
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Low",
+              "Medium",
+              "High",
+              "Critical"
+            ],
+            "matrix": [
+              [
+                43,
+                0,
+                2,
+                1
+              ],
+              [
+                2,
+                93,
+                4,
+                3
+              ],
+              [
+                3,
+                5,
+                88,
+                7
+              ],
+              [
+                1,
+                3,
+                0,
+                45
+              ]
+            ]
+          },
+          "selected": false
+        },
+        {
+          "algorithm": "Logistic Regression",
+          "mlflow_run_id": "c8d4d208e2394ea3b1cee6f5fff7f32f",
+          "hyperparameters": {
+            "C": 2.0,
+            "max_iter": 1000,
+            "solver": "lbfgs",
+            "random_state": 42
+          },
+          "training_duration_sec": 0.3349,
+          "metrics": {
+            "accuracy": 0.9133,
+            "macro_f1": 0.917,
+            "precision": 0.9109,
+            "recall": 0.9257
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Low",
+              "Medium",
+              "High",
+              "Critical"
+            ],
+            "matrix": [
+              [
+                45,
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                95,
+                4,
+                1
+              ],
+              [
+                0,
+                7,
+                88,
+                8
+              ],
+              [
+                0,
+                1,
+                2,
+                46
+              ]
+            ]
+          },
+          "selected": false
+        },
+        {
+          "algorithm": "Calibrated LinearSVC",
+          "mlflow_run_id": "83188bf3fc9c4bd7886f1ea6cb3fafde",
+          "hyperparameters": {
+            "C": 1.0,
+            "calibration_method": "sigmoid",
+            "cv": 3,
+            "random_state": 42
+          },
+          "training_duration_sec": 0.4673,
+          "metrics": {
+            "accuracy": 0.92,
+            "macro_f1": 0.9227,
+            "precision": 0.9169,
+            "recall": 0.9305
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Low",
+              "Medium",
+              "High",
+              "Critical"
+            ],
+            "matrix": [
+              [
+                45,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                95,
+                3,
+                2
+              ],
+              [
+                1,
+                7,
+                90,
+                5
+              ],
+              [
+                0,
+                3,
+                0,
+                46
+              ]
+            ]
+          },
+          "selected": true
+        }
+      ]
+    },
+    "routing_queue": {
+      "labels": [
+        "Technical",
+        "Billing",
+        "Account",
+        "General"
+      ],
+      "selected_model": {
+        "algorithm": "Multinomial Naive Bayes",
+        "mlflow_run_id": "2f1e1a604b1f4ec0a7fcb1bde647718d",
+        "hyperparameters": {
+          "alpha": 0.5,
+          "fit_prior": true
+        },
+        "training_duration_sec": 0.1457,
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Technical",
+            "Billing",
+            "Account",
+            "General"
+          ],
+          "matrix": [
+            [
+              105,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              66,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              69,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              60
+            ]
+          ]
+        },
+        "selected": true
+      },
+      "candidates": [
+        {
+          "algorithm": "Multinomial Naive Bayes",
+          "mlflow_run_id": "2f1e1a604b1f4ec0a7fcb1bde647718d",
+          "hyperparameters": {
+            "alpha": 0.5,
+            "fit_prior": true
+          },
+          "training_duration_sec": 0.1457,
+          "metrics": {
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Technical",
+              "Billing",
+              "Account",
+              "General"
+            ],
+            "matrix": [
+              [
+                105,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                66,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                69,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                60
+              ]
+            ]
+          },
+          "selected": true
+        },
+        {
+          "algorithm": "Random Forest",
+          "mlflow_run_id": "bbfce393961a486ab38d2aa6a696c94a",
+          "hyperparameters": {
+            "n_estimators": 200,
+            "max_depth": 24,
+            "min_samples_split": 2,
+            "random_state": 42
+          },
+          "training_duration_sec": 0.8349,
+          "metrics": {
+            "accuracy": 0.98,
+            "macro_f1": 0.9794,
+            "precision": 0.9787,
+            "recall": 0.98
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Technical",
+              "Billing",
+              "Account",
+              "General"
+            ],
+            "matrix": [
+              [
+                103,
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                65,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                67,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                59
+              ]
+            ]
+          },
+          "selected": false
+        },
+        {
+          "algorithm": "Logistic Regression",
+          "mlflow_run_id": "1d7c8a2320314f448bd27411b3ca927b",
+          "hyperparameters": {
+            "C": 2.0,
+            "max_iter": 1000,
+            "solver": "lbfgs",
+            "random_state": 42
+          },
+          "training_duration_sec": 0.2484,
+          "metrics": {
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Technical",
+              "Billing",
+              "Account",
+              "General"
+            ],
+            "matrix": [
+              [
+                105,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                66,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                69,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                60
+              ]
+            ]
+          },
+          "selected": false
+        },
+        {
+          "algorithm": "Calibrated LinearSVC",
+          "mlflow_run_id": "3b9a4275dd9f416b9a38f52b25707081",
+          "hyperparameters": {
+            "C": 1.0,
+            "calibration_method": "sigmoid",
+            "cv": 3,
+            "random_state": 42
+          },
+          "training_duration_sec": 0.5272,
+          "metrics": {
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Technical",
+              "Billing",
+              "Account",
+              "General"
+            ],
+            "matrix": [
+              [
+                105,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                66,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                69,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                60
+              ]
+            ]
+          },
+          "selected": false
+        }
+      ]
+    }
+  }
+}

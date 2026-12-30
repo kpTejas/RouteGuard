@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Data, Models, Logs, MLflow local store
+mlruns/
+mlflow.db
+logs/*.jsonl
+!logs/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.env
